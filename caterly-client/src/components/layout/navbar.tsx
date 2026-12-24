@@ -128,13 +128,8 @@ export default function Navbar() {
           <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand text-white">
             <ChefHat className="h-5 w-5" aria-hidden />
           </span>
-          <span className="flex flex-col justify-center">
-            <span className="font-display text-2xl font-semibold tracking-tight text-heading">
-              Caterly
-            </span>
-            <span className="text-xs">
-              Catering Made Simple
-            </span>
+          <span className="font-display text-2xl font-semibold tracking-tight text-heading">
+            Caterly
           </span>
         </Link>
 
