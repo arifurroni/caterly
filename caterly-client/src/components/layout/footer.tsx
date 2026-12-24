@@ -150,7 +150,7 @@ export default function Footer() {
 
         {/* Bottom bar */}
         <div className="mt-10 flex flex-col items-center justify-between gap-3 border-t border-white/15 pt-6 text-xs text-pink-100/70 sm:flex-row">
-          <p>© {YEAR} Caterly. All rights reserved.</p>
+          <p>© {YEAR} Caterly - Dhaka, Bangladesh. All rights reserved.</p>
           <p>
             Crafted with{" "}
             <span className="text-pink-200" aria-hidden>
