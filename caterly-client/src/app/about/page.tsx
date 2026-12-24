@@ -70,7 +70,7 @@ export default function AboutPage() {
             </Button>
           </div>
 
-          <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-border shadow-xl shadow-brand/10">
+          <div className="relative aspect-4/3 overflow-hidden rounded-3xl border border-border shadow-xl shadow-brand/10">
             <Image
               src="/images/about.jpg"
               alt="A spread of Caterly's signature curries, rice and fresh sides"
